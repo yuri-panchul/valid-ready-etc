@@ -1,0 +1,1 @@
+set_global_assignment -name SYSTEMVERILOG_FILE ff_fifo_with_reg_empty_full.sv

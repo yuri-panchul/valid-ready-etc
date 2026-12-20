@@ -1,0 +1,1107 @@
+Group : tb.rtl.coverage::cvr
+
+===============================================================================
+Group : tb.rtl.coverage::cvr
+===============================================================================
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING 
+ 96.51  96.51    1      100    1        1            64           64            
+
+
+Source File(s) : 
+
+/home/runner/fifo_coverage.sv
+
+1 Instances:
+
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING NAME 
+ 96.51 1      100    1        64           64            cg   
+
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group   tb.rtl.coverage::cvr
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 127      27        100     96.30   
+Crosses   21       1         20      97.22   
+
+
+Variables for Group  tb.rtl.coverage::cvr
+
+
+VARIABLE                                 EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+push                                     2        0         2       100.00  100  1      1        0                    
+coverpoint_without_bins_for_illustration 2        0         2       100.00  100  1      1        2                    
+pop                                      2        0         2       100.00  100  1      1        0                    
+empty                                    2        0         2       100.00  100  1      1        0                    
+full                                     2        0         2       100.00  100  1      1        0                    
+push_transitions                         6        0         6       100.00  100  1      1        0                    
+push_pop_transitions                     3        0         3       100.00  100  1      1        0                    
+cnt                                      6        0         6       100.00  100  1      1        0                    
+rd_after_wr_pointer_distance             5        0         5       100.00  100  1      1        0                    
+wr_after_rd_pointer_distance             5        0         5       100.00  100  1      1        0                    
+rd_ptr_same_as_wr_ptr                    2        0         2       100.00  100  1      1        2                    
+push_pop_distance                        17       0         17      100.00  100  1      1        0                    
+write_data_auto                          64       26        38      59.38   100  1      1        64                   
+write_data_specific                      9        1         8       88.89   100  1      1        0                    
+
+
+Crosses for Group  tb.rtl.coverage::cvr
+
+
+CROSS    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cvr_cc   4        0         4       100.00  100  1      1        0                     
+cvr_cc_0 4        0         4       100.00  100  1      1        0                     
+cvr_cc_1 4        0         4       100.00  100  1      1        0                     
+cvr_cc_2 9        1         8       88.89   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for push
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+no_push 66    1        
+push    82    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable coverpoint_without_bins_for_illustration
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 2        0         2       100.00  
+
+
+Automatically Generated Bins for coverpoint_without_bins_for_illustration
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+auto[0] 66    1        
+auto[1] 82    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable pop
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for pop
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+no_pop 67    1        
+pop    81    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable empty
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for empty
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+not_empty 125   1        
+empty     23    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable full
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for full
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+not_full 128   1        
+full     20    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_transitions
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for push_transitions
+
+
+Bins
+
+NAME                COUNT AT LEAST 
+push_1_from_3_5_0_1 7     1        
+push_10001          4     1        
+push_101_or_1001    19    1        
+push_1001           6     1        
+push_101            13    1        
+push_010            11    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_pop_transitions
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for push_pop_transitions
+
+
+Bins
+
+NAME                         COUNT AT LEAST 
+non_consecutive_3_push_3_pop 18    1        
+consecutive_3_push_3_pop     1     1        
+push_010_pop_000             2     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cnt
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cnt
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_1 15    1        
+in_between_2 35    1        
+in_between_3 11    1        
+in_between_4 44    1        
+max          20    1        
+zero         23    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable rd_after_wr_pointer_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for rd_after_wr_pointer_distance
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_2 9     1        
+in_between_3 12    1        
+max          3     1        
+one          35    1        
+zero         43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable wr_after_rd_pointer_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for wr_after_rd_pointer_distance
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_2 23    1        
+in_between_3 2     1        
+max          9     1        
+one          12    1        
+zero         43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable rd_ptr_same_as_wr_ptr
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 2        0         2       100.00  
+
+
+Automatically Generated Bins for rd_ptr_same_as_wr_ptr
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+auto[0] 105   1        
+auto[1] 43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_pop_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 17       0         17      100.00  
+
+
+User Defined Bins for push_pop_distance
+
+
+Bins
+
+NAME                             COUNT AT LEAST 
+pop_far_from_push                44    1        
+push_far_from_pop                49    1        
+pop_near_after_push_-5           4     1        
+pop_near_after_push_-4           2     1        
+pop_near_after_push_-3           3     1        
+push_near_after_pop_range_3      3     1        
+push_near_after_pop_range_4      3     1        
+push_near_after_pop_range_5      3     1        
+push_near_after_pop_individual_3 3     1        
+push_near_after_pop_individual_4 3     1        
+push_near_after_pop_individual_5 3     1        
+push_near_after_pop_together     9     1        
+pop_nop_push                     12    1        
+push_nop_pop                     22    1        
+pop_push                         17    1        
+push_pop                         18    1        
+same_time                        55    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable write_data_auto
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 64       26        38      59.38   
+
+
+Automatically Generated Bins for write_data_auto
+
+
+Uncovered bins
+
+NAME                            COUNT AT LEAST NUMBER 
+[auto[8:11]]                    0     1        1      
+[auto[52:55]]                   0     1        1      
+[auto[84:87]]                   0     1        1      
+[auto[96:99]]                   0     1        1      
+[auto[108:111] - auto[120:123]] --    --       4      
+[auto[128:131] - auto[140:143]] --    --       4      
+[auto[148:151]]                 0     1        1      
+[auto[176:179] - auto[188:191]] --    --       4      
+[auto[196:199]]                 0     1        1      
+[auto[216:219] - auto[236:239]] --    --       6      
+[auto[244:247] - auto[248:251]] --    --       2      
+
+
+Covered bins
+
+NAME          COUNT AT LEAST 
+auto[0:3]     8     1        
+auto[4:7]     2     1        
+auto[12:15]   6     1        
+auto[16:19]   9     1        
+auto[20:23]   1     1        
+auto[24:27]   2     1        
+auto[28:31]   3     1        
+auto[32:35]   11    1        
+auto[36:39]   3     1        
+auto[40:43]   1     1        
+auto[44:47]   4     1        
+auto[48:51]   6     1        
+auto[56:59]   3     1        
+auto[60:63]   2     1        
+auto[64:67]   1     1        
+auto[68:71]   29    1        
+auto[72:75]   2     1        
+auto[76:79]   4     1        
+auto[80:83]   2     1        
+auto[88:91]   3     1        
+auto[92:95]   2     1        
+auto[100:103] 2     1        
+auto[104:107] 3     1        
+auto[124:127] 5     1        
+auto[144:147] 1     1        
+auto[152:155] 3     1        
+auto[156:159] 5     1        
+auto[160:163] 4     1        
+auto[164:167] 1     1        
+auto[168:171] 1     1        
+auto[172:175] 2     1        
+auto[192:195] 1     1        
+auto[200:203] 1     1        
+auto[204:207] 4     1        
+auto[208:211] 1     1        
+auto[212:215] 1     1        
+auto[240:243] 6     1        
+auto[252:255] 3     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable write_data_specific
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 9        1         8       88.89   
+
+
+User Defined Bins for write_data_specific
+
+
+Uncovered bins
+
+NAME                             COUNT AT LEAST NUMBER 
+from_12_till_20_in_3_bins[17:1b] 0     1        1      
+
+
+Excluded/Illegal bins
+
+NAME      COUNT STATUS   
+to_ignore 0     Excluded 
+
+
+Covered bins
+
+NAME                             COUNT AT LEAST 
+hex_2X                           13    1        
+binary_xx1x1x1x                  6     1        
+mixed                            3     1        
+from_12_till_20_in_3_bins[12:16] 2     1        
+from_12_till_20_in_3_bins[1c:20] 1     1        
+from_12_till_20                  3     1        
+equal_12_or_20                   1     1        
+equal_12                         1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc
+
+
+Samples crossed: push pop
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc
+
+
+Bins
+
+push    pop    COUNT AT LEAST 
+no_push pop    32    1        
+no_push no_pop 34    1        
+push    pop    49    1        
+push    no_pop 33    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_0
+
+
+Samples crossed: push empty
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc_0
+
+
+Bins
+
+push    empty     COUNT AT LEAST 
+no_push empty     14    1        
+no_push not_empty 52    1        
+push    empty     9     1        
+push    not_empty 73    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_1
+
+
+Samples crossed: pop full
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc_1
+
+
+Bins
+
+pop    full     COUNT AT LEAST 
+no_pop not_full 60    1        
+no_pop full     7     1        
+pop    not_full 68    1        
+pop    full     13    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_2
+
+
+Samples crossed: push pop empty full
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              9        1         8       88.89   1       
+Automatically Generated Cross Bins 9        1         8       88.89   1       
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cvr_cc_2
+
+
+Uncovered bins
+
+push      pop      empty   full   COUNT AT LEAST NUMBER 
+[no_push] [no_pop] [empty] [full] 0     1        1      
+
+
+Covered bins
+
+push    pop    empty     full     COUNT AT LEAST 
+no_push no_pop not_empty not_full 13    1        
+no_push no_pop not_empty full     7     1        
+no_push no_pop empty     not_full 14    1        
+no_push pop    not_empty not_full 19    1        
+no_push pop    not_empty full     13    1        
+push    no_pop not_empty not_full 24    1        
+push    no_pop empty     not_full 9     1        
+push    pop    not_empty not_full 49    1        
+
+
+User Defined Cross Bins for cvr_cc_2
+
+
+Excluded/Illegal bins
+
+NAME              COUNT STATUS  
+illegal_pop_empty 0     Illegal 
+illegal_push_full 0     Illegal 
+
+
+-------------------------------------------------------------------------------
+===============================================================================
+Group Instance : cg
+===============================================================================
+Comment: Comment for the report: fifo covergroup
+SCORE  WEIGHT GOAL   AT LEAST AUTO BIN MAX PRINT MISSING 
+ 96.51 1      100    1        64           64            
+
+
+Group:
+
+SCORE  INSTANCES WEIGHT GOAL   AT LEAST PER INSTANCE AUTO BIN MAX PRINT MISSING COMMENT NAME                 
+ 96.51  96.51    1      100    1        1            64           64                    tb.rtl.coverage::cvr 
+
+
+
+-------------------------------------------------------------------------------
+
+Summary for Group Instance   cg
+
+
+
+CATEGORY  EXPECTED UNCOVERED COVERED PERCENT 
+Variables 127      27        100     96.30   
+Crosses   21       1         20      97.22   
+
+
+Variables for Group Instance  cg
+
+
+VARIABLE                                 EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST AUTO BIN MAX COMMENT 
+push                                     2        0         2       100.00  100  1      1        0                    
+coverpoint_without_bins_for_illustration 2        0         2       100.00  100  1      1        2                    
+pop                                      2        0         2       100.00  100  1      1        0                    
+empty                                    2        0         2       100.00  100  1      1        0                    
+full                                     2        0         2       100.00  100  1      1        0                    
+push_transitions                         6        0         6       100.00  100  1      1        0                    
+push_pop_transitions                     3        0         3       100.00  100  1      1        0                    
+cnt                                      6        0         6       100.00  100  1      1        0                    
+rd_after_wr_pointer_distance             5        0         5       100.00  100  1      1        0                    
+wr_after_rd_pointer_distance             5        0         5       100.00  100  1      1        0                    
+rd_ptr_same_as_wr_ptr                    2        0         2       100.00  100  1      1        2                    
+push_pop_distance                        17       0         17      100.00  100  1      1        0                    
+write_data_auto                          64       26        38      59.38   100  1      1        64                   
+write_data_specific                      9        1         8       88.89   100  1      1        0                    
+
+
+Crosses for Group Instance  cg
+
+
+CROSS    EXPECTED UNCOVERED COVERED PERCENT GOAL WEIGHT AT LEAST PRINT MISSING COMMENT 
+cvr_cc   4        0         4       100.00  100  1      1        0                     
+cvr_cc_0 4        0         4       100.00  100  1      1        0                     
+cvr_cc_1 4        0         4       100.00  100  1      1        0                     
+cvr_cc_2 9        1         8       88.89   100  1      1        0                     
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for push
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+no_push 66    1        
+push    82    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable coverpoint_without_bins_for_illustration
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 2        0         2       100.00  
+
+
+Automatically Generated Bins for coverpoint_without_bins_for_illustration
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+auto[0] 66    1        
+auto[1] 82    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable pop
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for pop
+
+
+Bins
+
+NAME   COUNT AT LEAST 
+no_pop 67    1        
+pop    81    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable empty
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for empty
+
+
+Bins
+
+NAME      COUNT AT LEAST 
+not_empty 125   1        
+empty     23    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable full
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 2        0         2       100.00  
+
+
+User Defined Bins for full
+
+
+Bins
+
+NAME     COUNT AT LEAST 
+not_full 128   1        
+full     20    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_transitions
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for push_transitions
+
+
+Bins
+
+NAME                COUNT AT LEAST 
+push_1_from_3_5_0_1 7     1        
+push_10001          4     1        
+push_101_or_1001    19    1        
+push_1001           6     1        
+push_101            13    1        
+push_010            11    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_pop_transitions
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 3        0         3       100.00  
+
+
+User Defined Bins for push_pop_transitions
+
+
+Bins
+
+NAME                         COUNT AT LEAST 
+non_consecutive_3_push_3_pop 18    1        
+consecutive_3_push_3_pop     1     1        
+push_010_pop_000             2     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable cnt
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 6        0         6       100.00  
+
+
+User Defined Bins for cnt
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_1 15    1        
+in_between_2 35    1        
+in_between_3 11    1        
+in_between_4 44    1        
+max          20    1        
+zero         23    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable rd_after_wr_pointer_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for rd_after_wr_pointer_distance
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_2 9     1        
+in_between_3 12    1        
+max          3     1        
+one          35    1        
+zero         43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable wr_after_rd_pointer_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 5        0         5       100.00  
+
+
+User Defined Bins for wr_after_rd_pointer_distance
+
+
+Excluded/Illegal bins
+
+NAME   COUNT STATUS  
+others 0     Illegal 
+
+
+Covered bins
+
+NAME         COUNT AT LEAST 
+in_between_2 23    1        
+in_between_3 2     1        
+max          9     1        
+one          12    1        
+zero         43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable rd_ptr_same_as_wr_ptr
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 2        0         2       100.00  
+
+
+Automatically Generated Bins for rd_ptr_same_as_wr_ptr
+
+
+Bins
+
+NAME    COUNT AT LEAST 
+auto[0] 105   1        
+auto[1] 43    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable push_pop_distance
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 17       0         17      100.00  
+
+
+User Defined Bins for push_pop_distance
+
+
+Bins
+
+NAME                             COUNT AT LEAST 
+pop_far_from_push                44    1        
+push_far_from_pop                49    1        
+pop_near_after_push_-5           4     1        
+pop_near_after_push_-4           2     1        
+pop_near_after_push_-3           3     1        
+push_near_after_pop_range_3      3     1        
+push_near_after_pop_range_4      3     1        
+push_near_after_pop_range_5      3     1        
+push_near_after_pop_individual_3 3     1        
+push_near_after_pop_individual_4 3     1        
+push_near_after_pop_individual_5 3     1        
+push_near_after_pop_together     9     1        
+pop_nop_push                     12    1        
+push_nop_pop                     22    1        
+pop_push                         17    1        
+push_pop                         18    1        
+same_time                        55    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable write_data_auto
+
+
+CATEGORY                     EXPECTED UNCOVERED COVERED PERCENT 
+Automatically Generated Bins 64       26        38      59.38   
+
+
+Automatically Generated Bins for write_data_auto
+
+
+Uncovered bins
+
+NAME                            COUNT AT LEAST NUMBER 
+[auto[8:11]]                    0     1        1      
+[auto[52:55]]                   0     1        1      
+[auto[84:87]]                   0     1        1      
+[auto[96:99]]                   0     1        1      
+[auto[108:111] - auto[120:123]] --    --       4      
+[auto[128:131] - auto[140:143]] --    --       4      
+[auto[148:151]]                 0     1        1      
+[auto[176:179] - auto[188:191]] --    --       4      
+[auto[196:199]]                 0     1        1      
+[auto[216:219] - auto[236:239]] --    --       6      
+[auto[244:247] - auto[248:251]] --    --       2      
+
+
+Covered bins
+
+NAME          COUNT AT LEAST 
+auto[0:3]     8     1        
+auto[4:7]     2     1        
+auto[12:15]   6     1        
+auto[16:19]   9     1        
+auto[20:23]   1     1        
+auto[24:27]   2     1        
+auto[28:31]   3     1        
+auto[32:35]   11    1        
+auto[36:39]   3     1        
+auto[40:43]   1     1        
+auto[44:47]   4     1        
+auto[48:51]   6     1        
+auto[56:59]   3     1        
+auto[60:63]   2     1        
+auto[64:67]   1     1        
+auto[68:71]   29    1        
+auto[72:75]   2     1        
+auto[76:79]   4     1        
+auto[80:83]   2     1        
+auto[88:91]   3     1        
+auto[92:95]   2     1        
+auto[100:103] 2     1        
+auto[104:107] 3     1        
+auto[124:127] 5     1        
+auto[144:147] 1     1        
+auto[152:155] 3     1        
+auto[156:159] 5     1        
+auto[160:163] 4     1        
+auto[164:167] 1     1        
+auto[168:171] 1     1        
+auto[172:175] 2     1        
+auto[192:195] 1     1        
+auto[200:203] 1     1        
+auto[204:207] 4     1        
+auto[208:211] 1     1        
+auto[212:215] 1     1        
+auto[240:243] 6     1        
+auto[252:255] 3     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Variable write_data_specific
+
+
+CATEGORY          EXPECTED UNCOVERED COVERED PERCENT 
+User Defined Bins 9        1         8       88.89   
+
+
+User Defined Bins for write_data_specific
+
+
+Uncovered bins
+
+NAME                             COUNT AT LEAST NUMBER 
+from_12_till_20_in_3_bins[17:1b] 0     1        1      
+
+
+Excluded/Illegal bins
+
+NAME      COUNT STATUS   
+to_ignore 0     Excluded 
+
+
+Covered bins
+
+NAME                             COUNT AT LEAST 
+hex_2X                           13    1        
+binary_xx1x1x1x                  6     1        
+mixed                            3     1        
+from_12_till_20_in_3_bins[12:16] 2     1        
+from_12_till_20_in_3_bins[1c:20] 1     1        
+from_12_till_20                  3     1        
+equal_12_or_20                   1     1        
+equal_12                         1     1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc
+
+
+Samples crossed: push pop
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc
+
+
+Bins
+
+push    pop    COUNT AT LEAST 
+no_push pop    32    1        
+no_push no_pop 34    1        
+push    pop    49    1        
+push    no_pop 33    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_0
+
+
+Samples crossed: push empty
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc_0
+
+
+Bins
+
+push    empty     COUNT AT LEAST 
+no_push empty     14    1        
+no_push not_empty 52    1        
+push    empty     9     1        
+push    not_empty 73    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_1
+
+
+Samples crossed: pop full
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+Automatically Generated Cross Bins 4        0         4       100.00          
+
+
+Automatically Generated Cross Bins for cvr_cc_1
+
+
+Bins
+
+pop    full     COUNT AT LEAST 
+no_pop not_full 60    1        
+no_pop full     7     1        
+pop    not_full 68    1        
+pop    full     13    1        
+
+
+-------------------------------------------------------------------------------
+
+Summary for Cross cvr_cc_2
+
+
+Samples crossed: push pop empty full
+CATEGORY                           EXPECTED UNCOVERED COVERED PERCENT MISSING 
+TOTAL                              9        1         8       88.89   1       
+Automatically Generated Cross Bins 9        1         8       88.89   1       
+User Defined Cross Bins            0        0         0                       
+
+
+Automatically Generated Cross Bins for cvr_cc_2
+
+
+Uncovered bins
+
+push      pop      empty   full   COUNT AT LEAST NUMBER 
+[no_push] [no_pop] [empty] [full] 0     1        1      
+
+
+Covered bins
+
+push    pop    empty     full     COUNT AT LEAST 
+no_push no_pop not_empty not_full 13    1        
+no_push no_pop not_empty full     7     1        
+no_push no_pop empty     not_full 14    1        
+no_push pop    not_empty not_full 19    1        
+no_push pop    not_empty full     13    1        
+push    no_pop not_empty not_full 24    1        
+push    no_pop empty     not_full 9     1        
+push    pop    not_empty not_full 49    1        
+
+
+User Defined Cross Bins for cvr_cc_2
+
+
+Excluded/Illegal bins
+
+NAME              COUNT STATUS  
+illegal_pop_empty 0     Illegal 
+illegal_push_full 0     Illegal 
+
+

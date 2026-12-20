@@ -1,0 +1,26 @@
+<session version="1.1" release="S-2021.09" timestp="2023-03-19 23:11:41 GMT">
+  <info>
+    <attr name="datetime" value="Sun Mar 19 19:11:41 2023
+"/>
+    <attr name="command" value="urg -dir simv.vdb -format both"/>
+  </info>
+  <hvp>
+    <datadef>
+      <metdef name="Group" type="percent" aggregator="average" builtin="1" />
+    </datadef>
+  </hvp>
+  <old_coverage>
+  <scope type="top" name="top">
+    <metric name="Group" value="96.5085%" />
+  </scope>
+  <scope type="instance" name="top">
+  </scope>
+  <scope type="group" name="top">
+    <scope type="group" name="tb.rtl.coverage::cvr">
+      <metric name="Group" value="96.5085%" />
+    </scope>
+  </scope>
+  <scope type="assert" name="Statistics">
+  </scope>
+  </old_coverage>
+</session>

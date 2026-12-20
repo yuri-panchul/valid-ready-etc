@@ -1,0 +1,1 @@
+set_global_assignment -name SYSTEMVERILOG_FILE gearbox_1_to_2.sv

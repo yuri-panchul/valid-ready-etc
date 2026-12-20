@@ -1,0 +1,83 @@
+VCD info: dumpfile dump.vcd opened for output.
+VCD warning: $dumpvars: Unsupported argument type (vpiPackage)
+time      10 cycle     0
+time      20 cycle     1
+time      30 cycle     2
+time      40 cycle     3 rst        up_rdy
+time      50 cycle     4 rst        up_rdy
+*** Run back-to-back
+time      60 cycle     5 rst        up_rdy
+time      70 cycle     6     up_vld up_rdy A          down_rdy
+time      80 cycle     7     up_vld up_rdy O down_vld down_rdy AO
+time      90 cycle     8     up_vld up_rdy G          down_rdy
+time     100 cycle     9     up_vld up_rdy A down_vld down_rdy GA
+time     110 cycle    10     up_vld up_rdy F          down_rdy
+time     120 cycle    11     up_vld up_rdy N down_vld down_rdy FN
+time     130 cycle    12     up_vld up_rdy U          down_rdy
+time     140 cycle    13     up_vld up_rdy F down_vld down_rdy UF
+time     150 cycle    14     up_vld up_rdy A          down_rdy
+*** Random up_vld and down_rdy
+time     160 cycle    15     up_vld up_rdy N down_vld down_rdy AN
+time     170 cycle    16     up_vld up_rdy Q
+time     180 cycle    17            up_rdy            down_rdy
+time     190 cycle    18            up_rdy            down_rdy
+time     200 cycle    19            up_rdy            down_rdy
+time     210 cycle    20     up_vld          down_vld
+time     220 cycle    21     up_vld up_rdy Z down_vld down_rdy QZ
+time     230 cycle    22            up_rdy
+time     240 cycle    23     up_vld up_rdy L
+time     250 cycle    24     up_vld up_rdy F down_vld down_rdy LF
+time     260 cycle    25            up_rdy
+time     270 cycle    26            up_rdy
+time     280 cycle    27     up_vld up_rdy F
+time     290 cycle    28     up_vld up_rdy E down_vld down_rdy FE
+time     300 cycle    29     up_vld up_rdy S
+time     310 cycle    30            up_rdy            down_rdy
+time     320 cycle    31     up_vld          down_vld
+time     330 cycle    32     up_vld          down_vld
+time     340 cycle    33     up_vld          down_vld
+time     350 cycle    34     up_vld          down_vld
+time     360 cycle    35     up_vld          down_vld
+time     370 cycle    36     up_vld up_rdy K down_vld down_rdy SK
+time     380 cycle    37            up_rdy            down_rdy
+time     390 cycle    38     up_vld up_rdy K
+time     400 cycle    39
+time     410 cycle    40            up_rdy            down_rdy
+time     420 cycle    41     up_vld up_rdy X down_vld down_rdy KX
+time     430 cycle    42     up_vld up_rdy P          down_rdy
+time     440 cycle    43     up_vld up_rdy G down_vld down_rdy PG
+time     450 cycle    44     up_vld up_rdy Q
+time     460 cycle    45     up_vld          down_vld
+time     470 cycle    46     up_vld up_rdy V down_vld down_rdy QV
+time     480 cycle    47            up_rdy            down_rdy
+time     490 cycle    48     up_vld up_rdy I          down_rdy
+time     500 cycle    49     up_vld up_rdy K down_vld down_rdy IK
+time     510 cycle    50            up_rdy
+time     520 cycle    51            up_rdy            down_rdy
+time     530 cycle    52     up_vld up_rdy J
+time     540 cycle    53     up_vld up_rdy G down_vld down_rdy JG
+time     550 cycle    54     up_vld up_rdy T          down_rdy
+time     560 cycle    55     up_vld up_rdy G down_vld down_rdy TG
+time     570 cycle    56     up_vld up_rdy R
+time     580 cycle    57
+time     590 cycle    58
+time     600 cycle    59     up_vld up_rdy G down_vld down_rdy RG
+time     610 cycle    60     up_vld up_rdy E          down_rdy
+time     620 cycle    61     up_vld up_rdy Q down_vld down_rdy EQ
+time     630 cycle    62            up_rdy
+time     640 cycle    63     up_vld up_rdy P
+time     650 cycle    64     up_vld up_rdy L down_vld down_rdy PL
+*** Draining the pipeline: up_vld=0, down_rdy=1
+time     660 cycle    65            up_rdy
+time     670 cycle    66            up_rdy            down_rdy
+time     680 cycle    67            up_rdy            down_rdy
+time     690 cycle    68            up_rdy            down_rdy
+time     700 cycle    69            up_rdy            down_rdy
+time     710 cycle    70            up_rdy            down_rdy
+time     720 cycle    71            up_rdy            down_rdy
+time     730 cycle    72            up_rdy            down_rdy
+time     740 cycle    73            up_rdy            down_rdy
+time     750 cycle    74            up_rdy            down_rdy
+time     760 cycle    75
+
+number of transfers : up 36 down 18 per 70 cycles

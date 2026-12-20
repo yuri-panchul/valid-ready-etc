@@ -1,0 +1,21 @@
+Dashboard
+
+Date: Sun Mar 19 19:11:41 2023
+
+User: unknown
+
+Version: S-2021.09
+Command line: urg -dir simv.vdb -format both
+Number of tests: 1
+
+-------------------------------------------------------------------------------
+Total Coverage Summary 
+SCORE  GROUP  
+ 96.51  96.51 
+
+
+-------------------------------------------------------------------------------
+Total Groups Coverage Summary 
+SCORE  INST SCORE WEIGHT 
+ 96.51  96.51     1      
+

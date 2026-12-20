@@ -1,0 +1,80 @@
+2 monitor: write address arrived: 00000100
+2 monitor: write data arrived: 00000123
+2 monitor: write shadow memory [00000100] = 00000123
+3 monitor: write response
+4 monitor: write address arrived: 00000200
+4 monitor: write data arrived: 00000456
+4 monitor: write shadow memory [00000200] = 00000456
+5 monitor: write response
+6 monitor: write address arrived: 00000300
+6 monitor: write data arrived: 00000789
+6 monitor: write shadow memory [00000300] = 00000789
+7 monitor: write response
+8 monitor: write address arrived: 6785d07f
+8 monitor: write data arrived: 00000123
+8 monitor: write shadow memory [6785d07f] = 00000123
+9 monitor: write address arrived: 00000500
+9 monitor: write data arrived: d77205a9
+9 monitor: write shadow memory [00000500] = d77205a9
+9 monitor: write response
+10 monitor: write address arrived: 00000600
+10 monitor: write data arrived: 00000789
+10 monitor: write shadow memory [00000600] = 00000789
+10 monitor: write response
+11 monitor: write response
+12 monitor: write address arrived: 00000700
+13 monitor: write address arrived: 00000800
+14 monitor: write address arrived: 00000900
+15 monitor: write data arrived: 00000123
+15 monitor: write shadow memory [00000700] = 00000123
+16 monitor: write response
+19 monitor: write data arrived: 00000456
+19 monitor: write shadow memory [00000800] = 00000456
+20 monitor: write response
+23 monitor: write data arrived: 00000789
+23 monitor: write shadow memory [00000900] = 00000789
+24 monitor: write response
+25 monitor: write data arrived: 00000123
+26 monitor: write data arrived: 00000456
+27 monitor: write data arrived: 00000789
+28 monitor: write address arrived: 00000a00
+28 monitor: write shadow memory [00000a00] = 00000123
+29 monitor: write response
+32 monitor: write address arrived: 00000b00
+32 monitor: write shadow memory [00000b00] = 00000456
+33 monitor: write response
+36 monitor: write address arrived: 00000c00
+36 monitor: write shadow memory [00000c00] = 00000789
+37 monitor: write response
+38 monitor: read shadow memory [00000100] = 00000123, id=14
+39 monitor: read data arrived: 00000123, id=14
+40 monitor: read shadow memory [00000200] = 00000456, id=10
+41 monitor: read data arrived: 00000456, id=10
+42 monitor: read shadow memory [00000300] = 00000789, id=10
+43 monitor: read data arrived: 00000789, id=10
+44 monitor: attempt to read from the shadow memory location 00000400 which was not written
+45 monitor: read data arrived: xxxxxxxx, id=0
+46 monitor: read shadow memory [00000500] = d77205a9, id=15
+47 monitor: read data arrived: d77205a9, id=15
+48 monitor: read shadow memory [00000100] = 00000123, id=0
+49 monitor: read shadow memory [00000200] = 00000456, id=0
+49 monitor: read data arrived: 00000123, id=0
+50 monitor: read shadow memory [00000300] = 00000789, id=0
+50 monitor: read data arrived: 00000456, id=0
+51 monitor: attempt to read from the shadow memory location 00000400 which was not written
+51 monitor: read data arrived: 00000789, id=0
+52 monitor: read shadow memory [00000500] = d77205a9, id=0
+52 monitor: read data arrived: xxxxxxxx, id=0
+53 monitor: read data arrived: d77205a9, id=0
+54 monitor: read shadow memory [00000100] = 00000123, id=3
+55 monitor: read shadow memory [00000200] = 00000456, id=3
+56 monitor: read shadow memory [00000300] = 00000789, id=9
+57 monitor: attempt to read from the shadow memory location 00000400 which was not written
+58 monitor: read shadow memory [00000500] = d77205a9, id=10
+74 monitor: read data arrived: 00000123, id=3
+75 monitor: read data arrived: xxxxxxxx, id=6
+76 monitor: read data arrived: 00000456, id=3
+77 monitor: read data arrived: 00000789, id=9
+78 monitor: read data arrived: d77205a9, id=10
+monitor: the shadow memory dump
+monitor: end of the shadow memory dump

@@ -1,0 +1,314 @@
+*** axi_testbench.test_non_pipelined_writes ***
+1 master: started write address transmittion: write addr='h100 d='h00000123
+1 master: started write data transmittion: write addr='h100 d='h00000123
+2 monitor: write address arrived: 00000100
+2 monitor: write data arrived: 00000123
+2 monitor: write shadow memory [00000100] = 00000123
+slave: write memory [00000100] = 00000123
+2 master: write address transmitted: write addr='h100 d='h00000123
+2 master: write data transmitted: write addr='h100 d='h00000123
+3 monitor: write response
+3 master: received write response: write addr='h100 d='h00000123
+3 master: started write address transmittion: write addr='h200 d='h00000456
+3 master: started write data transmittion: write addr='h200 d='h00000456
+4 monitor: write address arrived: 00000200
+4 monitor: write data arrived: 00000456
+4 monitor: write shadow memory [00000200] = 00000456
+slave: write memory [00000200] = 00000456
+4 master: write address transmitted: write addr='h200 d='h00000456
+4 master: write data transmitted: write addr='h200 d='h00000456
+5 monitor: write response
+5 master: received write response: write addr='h200 d='h00000456
+5 master: started write address transmittion: write addr='h300 d='h00000789
+5 master: started write data transmittion: write addr='h300 d='h00000789
+6 monitor: write address arrived: 00000300
+6 monitor: write data arrived: 00000789
+6 monitor: write shadow memory [00000300] = 00000789
+slave: write memory [00000300] = 00000789
+6 master: write address transmitted: write addr='h300 d='h00000789
+6 master: write data transmitted: write addr='h300 d='h00000789
+7 monitor: write response
+7 master: received write response: write addr='h300 d='h00000789
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+slave: end of memory dump
+*** axi_testbench.test_pipelined_writes_back_to_back ***
+7 master: started write address transmittion: write addr='h6785d07f d='h00000123
+7 master: started write data transmittion: write addr='h6785d07f d='h00000123
+8 monitor: write address arrived: 6785d07f
+8 monitor: write data arrived: 00000123
+8 monitor: write shadow memory [6785d07f] = 00000123
+slave: write memory [6785d07f] = 00000123
+8 master: write address transmitted: write addr='h6785d07f d='h00000123
+8 master: write data transmitted: write addr='h6785d07f d='h00000123
+8 master: started write address transmittion: write addr='h500 d='hd77205a9
+8 master: started write data transmittion: write addr='h500 d='hd77205a9
+9 monitor: write address arrived: 00000500
+9 monitor: write data arrived: d77205a9
+9 monitor: write shadow memory [00000500] = d77205a9
+9 monitor: write response
+slave: write memory [00000500] = d77205a9
+9 master: received write response: write addr='h6785d07f d='h00000123
+9 master: write address transmitted: write addr='h500 d='hd77205a9
+9 master: write data transmitted: write addr='h500 d='hd77205a9
+9 master: started write address transmittion: write addr='h600 d='h00000789
+9 master: started write data transmittion: write addr='h600 d='h00000789
+10 monitor: write address arrived: 00000600
+10 monitor: write data arrived: 00000789
+10 monitor: write shadow memory [00000600] = 00000789
+10 monitor: write response
+slave: write memory [00000600] = 00000789
+10 master: received write response: write addr='h500 d='hd77205a9
+10 master: write address transmitted: write addr='h600 d='h00000789
+10 master: write data transmitted: write addr='h600 d='h00000789
+11 monitor: write response
+11 master: received write response: write addr='h600 d='h00000789
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+*** axi_testbench.test_write_data_delayed ***
+11 master: started write address transmittion: write addr='h700 d='h00000123 data_delay=3
+12 monitor: write address arrived: 00000700
+12 master: write address transmitted: write addr='h700 d='h00000123 data_delay=2
+12 master: started write address transmittion: write addr='h800 d='h00000456 data_delay=3
+13 monitor: write address arrived: 00000800
+13 master: write address transmitted: write addr='h800 d='h00000456 data_delay=3
+13 master: started write address transmittion: write addr='h900 d='h00000789 data_delay=3
+14 monitor: write address arrived: 00000900
+14 master: write address transmitted: write addr='h900 d='h00000789 data_delay=3
+14 master: started write data transmittion: write addr='h700 d='h00000123
+15 monitor: write data arrived: 00000123
+15 monitor: write shadow memory [00000700] = 00000123
+slave: write memory [00000700] = 00000123
+15 master: write data transmitted: write addr='h700 d='h00000123
+16 monitor: write response
+16 master: received write response: write addr='h700 d='h00000123
+18 master: started write data transmittion: write addr='h800 d='h00000456
+19 monitor: write data arrived: 00000456
+19 monitor: write shadow memory [00000800] = 00000456
+slave: write memory [00000800] = 00000456
+19 master: write data transmitted: write addr='h800 d='h00000456
+20 monitor: write response
+20 master: received write response: write addr='h800 d='h00000456
+22 master: started write data transmittion: write addr='h900 d='h00000789
+23 monitor: write data arrived: 00000789
+23 monitor: write shadow memory [00000900] = 00000789
+slave: write memory [00000900] = 00000789
+23 master: write data transmitted: write addr='h900 d='h00000789
+24 monitor: write response
+24 master: received write response: write addr='h900 d='h00000789
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+*** axi_testbench.test_write_addr_delayed ***
+24 master: started write data transmittion: write addr='ha00 d='h00000123 addr_delay=2
+25 monitor: write data arrived: 00000123
+25 master: write data transmitted: write addr='ha00 d='h00000123 addr_delay=2
+25 master: started write data transmittion: write addr='hb00 d='h00000456 addr_delay=3
+26 monitor: write data arrived: 00000456
+26 master: write data transmitted: write addr='hb00 d='h00000456 addr_delay=3
+26 master: started write data transmittion: write addr='hc00 d='h00000789 addr_delay=3
+27 monitor: write data arrived: 00000789
+27 master: write data transmitted: write addr='hc00 d='h00000789 addr_delay=3
+27 master: started write address transmittion: write addr='ha00 d='h00000123
+28 monitor: write address arrived: 00000a00
+28 monitor: write shadow memory [00000a00] = 00000123
+slave: write memory [00000a00] = 00000123
+28 master: write address transmitted: write addr='ha00 d='h00000123
+29 monitor: write response
+29 master: received write response: write addr='ha00 d='h00000123
+31 master: started write address transmittion: write addr='hb00 d='h00000456
+32 monitor: write address arrived: 00000b00
+32 monitor: write shadow memory [00000b00] = 00000456
+slave: write memory [00000b00] = 00000456
+32 master: write address transmitted: write addr='hb00 d='h00000456
+33 monitor: write response
+33 master: received write response: write addr='hb00 d='h00000456
+35 master: started write address transmittion: write addr='hc00 d='h00000789
+36 monitor: write address arrived: 00000c00
+36 monitor: write shadow memory [00000c00] = 00000789
+slave: write memory [00000c00] = 00000789
+36 master: write address transmitted: write addr='hc00 d='h00000789
+37 monitor: write response
+37 master: received write response: write addr='hc00 d='h00000789
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+00000a00: 00000123
+00000b00: 00000456
+00000c00: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+*** axi_testbench.test_non_pipelined_reads ***
+37 master: started read address transmittion: read addr='h100 id=14
+38 monitor: read shadow memory [00000100] = 00000123, id=14
+slave: read memory [00000100] = 00000123
+38 master: read address transmitted: read addr='h100 id=14
+39 monitor: read data arrived: 00000123, id=14
+39 master: received read data: read addr='h100 id=14 d='h00000123
+39 master: started read address transmittion: read addr='h200 id=10
+40 monitor: read shadow memory [00000200] = 00000456, id=10
+slave: read memory [00000200] = 00000456
+40 master: read address transmitted: read addr='h200 id=10
+41 monitor: read data arrived: 00000456, id=10
+41 master: received read data: read addr='h200 id=10 d='h00000456
+41 master: started read address transmittion: read addr='h300 id=10
+42 monitor: read shadow memory [00000300] = 00000789, id=10
+slave: read memory [00000300] = 00000789
+42 master: read address transmitted: read addr='h300 id=10
+43 monitor: read data arrived: 00000789, id=10
+43 master: received read data: read addr='h300 id=10 d='h00000789
+43 master: started read address transmittion: read addr='h400
+44 monitor: attempt to read from the shadow memory location 00000400 which was not written
+slave: attempt to read from the memory location 00000400 which was not written
+44 master: read address transmitted: read addr='h400
+45 monitor: read data arrived: xxxxxxxx, id=0
+45 master: received read data: read addr='h400 d='hxxxxxxxx
+45 master: started read address transmittion: read addr='h500 id=15
+46 monitor: read shadow memory [00000500] = d77205a9, id=15
+slave: read memory [00000500] = d77205a9
+46 master: read address transmitted: read addr='h500 id=15
+47 monitor: read data arrived: d77205a9, id=15
+47 master: received read data: read addr='h500 id=15 d='hd77205a9
+test: read 00000123 00000456 00000789 xxxxxxxx d77205a9
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+00000a00: 00000123
+00000b00: 00000456
+00000c00: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+*** axi_testbench.test_non_pipelined_reads_in_order ***
+47 master: started read address transmittion: read addr='h100
+48 monitor: read shadow memory [00000100] = 00000123, id=0
+slave: read memory [00000100] = 00000123
+48 master: read address transmitted: read addr='h100
+48 master: started read address transmittion: read addr='h200
+49 monitor: read shadow memory [00000200] = 00000456, id=0
+49 monitor: read data arrived: 00000123, id=0
+slave: read memory [00000200] = 00000456
+49 master: received read data: read addr='h100 d='h00000123
+49 master: read address transmitted: read addr='h200
+49 master: started read address transmittion: read addr='h300
+50 monitor: read shadow memory [00000300] = 00000789, id=0
+50 monitor: read data arrived: 00000456, id=0
+slave: read memory [00000300] = 00000789
+50 master: received read data: read addr='h200 d='h00000456
+50 master: read address transmitted: read addr='h300
+50 master: started read address transmittion: read addr='h400
+51 monitor: attempt to read from the shadow memory location 00000400 which was not written
+51 monitor: read data arrived: 00000789, id=0
+slave: attempt to read from the memory location 00000400 which was not written
+51 master: received read data: read addr='h300 d='h00000789
+51 master: read address transmitted: read addr='h400
+51 master: started read address transmittion: read addr='h500
+52 monitor: read shadow memory [00000500] = d77205a9, id=0
+52 monitor: read data arrived: xxxxxxxx, id=0
+slave: read memory [00000500] = d77205a9
+52 master: received read data: read addr='h400 d='hxxxxxxxx
+52 master: read address transmitted: read addr='h500
+53 monitor: read data arrived: d77205a9, id=0
+53 master: received read data: read addr='h500 d='hd77205a9
+test: read 00000123 00000456 00000789 xxxxxxxx d77205a9
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+00000a00: 00000123
+00000b00: 00000456
+00000c00: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+*** axi_testbench.test_non_pipelined_reads_out_of_order ***
+53 master: started read address transmittion: read addr='h100 id=3
+54 monitor: read shadow memory [00000100] = 00000123, id=3
+slave: read memory [00000100] = 00000123
+54 master: read address transmitted: read addr='h100 id=3
+54 master: started read address transmittion: read addr='h200 id=3
+55 monitor: read shadow memory [00000200] = 00000456, id=3
+slave: read memory [00000200] = 00000456
+55 master: read address transmitted: read addr='h200 id=3
+55 master: started read address transmittion: read addr='h300 id=9
+56 monitor: read shadow memory [00000300] = 00000789, id=9
+slave: read memory [00000300] = 00000789
+56 master: read address transmitted: read addr='h300 id=9
+56 master: started read address transmittion: read addr='h400 id=6
+57 monitor: attempt to read from the shadow memory location 00000400 which was not written
+slave: attempt to read from the memory location 00000400 which was not written
+57 master: read address transmitted: read addr='h400 id=6
+57 master: started read address transmittion: read addr='h500 id=10
+58 monitor: read shadow memory [00000500] = d77205a9, id=10
+slave: read memory [00000500] = d77205a9
+58 master: read address transmitted: read addr='h500 id=10
+74 monitor: read data arrived: 00000123, id=3
+74 master: received read data: read addr='h100 id=3 d='h00000123
+75 monitor: read data arrived: xxxxxxxx, id=6
+75 master: received read data: read addr='h400 id=6 d='hxxxxxxxx
+76 monitor: read data arrived: 00000456, id=3
+76 master: received read data: read addr='h200 id=3 d='h00000456
+77 monitor: read data arrived: 00000789, id=9
+77 master: received read data: read addr='h300 id=9 d='h00000789
+78 monitor: read data arrived: d77205a9, id=10
+78 master: received read data: read addr='h500 id=10 d='hd77205a9
+test: read 00000123 00000456 00000789 xxxxxxxx d77205a9
+slave: memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+00000a00: 00000123
+00000b00: 00000456
+00000c00: 00000789
+6785d07f: 00000123
+slave: end of memory dump
+monitor: the shadow memory dump
+00000100: 00000123
+00000200: 00000456
+00000300: 00000789
+00000500: d77205a9
+00000600: 00000789
+00000700: 00000123
+00000800: 00000456
+00000900: 00000789
+00000a00: 00000123
+00000b00: 00000456
+00000c00: 00000789
+6785d07f: 00000123
+monitor: end of the shadow memory dump

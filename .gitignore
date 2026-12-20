@@ -1,0 +1,5 @@
+run/
+log.txt
+log_tb.txt
+log_tb_fpga_top.txt
+log_[0-9]*.txt

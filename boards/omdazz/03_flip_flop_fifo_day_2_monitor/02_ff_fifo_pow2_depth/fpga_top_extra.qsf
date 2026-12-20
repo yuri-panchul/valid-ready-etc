@@ -1,0 +1,1 @@
+set_global_assignment -name SYSTEMVERILOG_FILE ff_fifo_pow2_depth.sv

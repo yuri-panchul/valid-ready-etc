@@ -1,0 +1,3 @@
+set_global_assignment -name SYSTEMVERILOG_FILE flip_flop_fifo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE flow_controlled_register_with_half_perf.sv
+set_global_assignment -name SYSTEMVERILOG_FILE a_plus_b_using_flow_controlled_regs_with_half_perf.sv
